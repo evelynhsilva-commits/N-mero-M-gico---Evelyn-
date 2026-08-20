@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Número Mágico ✨ • Pink Game</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- TELA DE INÍCIO -->
+      <div id="start-screen">
+        <h1>Número Mágico</h1>
+        <p class="subtitle">
+          Escolha mentalmente um número entre 1 e 63. Deixe a magia rosa revelar
+          sua escolha ✨
+        </p>
+        <button class="primary" id="btn-start">Revelar Meu Número</button>
+      </div>
+
+      <!-- TELA DO JOGO -->
+      <div id="game-screen" class="hidden">
+        <div class="step-indicator" id="step-title">Visão 1 de 6</div>
+        <p class="subtitle">O seu número secreto está nesta carta?</p>
+
+        <div class="number-grid" id="grid"></div>
+
+        <div class="btn-group">
+          <button class="primary" id="btn-yes">Sim, eu o vejo 💕</button>
+          <button id="btn-no">Não está aqui 🌸</button>
+        </div>
+      </div>
+
+      <!-- TELA FINAL -->
+      <div id="result-screen" class="hidden">
+        <p class="step-indicator">Sua Magia Revelou</p>
+        <p class="subtitle" id="result-subtitle">Seu número secreto é...</p>
+        <div class="result-number" id="final-number">0</div>
+        <button class="primary" id="btn-restart">Jogar Novamente ✨</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
